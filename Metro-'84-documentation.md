@@ -28,6 +28,6 @@ Metrocenter '84 comes with a standard set of abbreviations that work pretty well
 
 ## Things that were cut
 
-One of the strenghts of Metro '84 is that it pretty much retains what you know and expect from Inform. But a few things were cut of course to make the library perform well on 8-bit machines: multiple object handling (take all, take three coins, etc), Plurals, darkness, reduced look modes, reduced inventory list management, clock support, oops/undo processing, compound commands (open chest and take all from it), some lesser used verbs (but not many), he/she/it processing and a huge reduction of library responses (mostly by combining similar ones). Timers are limited to 4 and text input to 64 characters.
+One of the strenghts of Metro '84 is that it pretty much retains what you know and expect from Inform. But a few things were cut of course to make the library perform well on 8-bit machines: multiple object handling (take all, take three coins, etc), plurals, darkness, reduced look modes, reduced inventory list management, clock support, oops/undo processing, compound commands (open chest and take all from it), some lesser used verbs (but not many), he/she/it processing and a huge reduction of library responses (mostly by combining similar ones). Timers are limited to 4 and text input to 64 characters.
 
 Hint: even though darkness handling was taken away from the library, you still can have dark rooms. See the Cloak of Darkness demo game as an example how to do it. 
