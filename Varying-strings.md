@@ -1,6 +1,4 @@
-# Inform 6.15R compiler | Varying strings
-
-The compiler pretty much behaves like the standard Inform 6.15 compiler from 1998. There is one major difference though: we added Sean Barrett's varying strings. The syntax is described below. Be sure to use the feature wisely. It is very convenient and wonderful to work with, but it is also resource hungry compared to a regular string. So if you're using it all over the place, you likely won't get very far with your game on Commodore 64 or the Amstrad CPC targets. 
+Note: the compiler pretty much behaves like the standard Inform 6.15 compiler from 1998. There is one major difference though: we added Sean Barrett's varying strings. The syntax is described below. Be sure to use the feature wisely. It is very convenient and wonderful to work with, but it is also resource hungry compared to a regular string. So if you're using it all over the place, you likely won't get very far with your game on Commodore 64 or the Amstrad CPC targets. 
 
 ## INFORM VARYING STRINGS v1.0 by Sean Barrett
 
