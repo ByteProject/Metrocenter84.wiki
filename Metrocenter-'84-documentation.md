@@ -1,5 +1,3 @@
-# Metrocenter '84 library documentation
-
 ## Features
 
 ### metro_scenery
