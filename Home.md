@@ -1,6 +1,6 @@
-# RetroInform | Metrocenter '84 Wiki
+Metrocenter '84 Wiki
 
-![RetroInfrom logo](https://p196.p4.n0.cdn.getcloudapp.com/items/L1u7E8B7/retro_inform.png)
+![Metrocenter84 logo](https://p196.p4.n0.cdn.getcloudapp.com/items/YEu1067k/metro_logo.png)
 
 Please select a topic from the menu to the right.
 
