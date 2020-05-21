@@ -24,6 +24,10 @@ The parser defines a standard compass object with corresponding directions. In c
 
 Metrocenter '84 comes with a standard set of abbreviations that work pretty well and offer a good text compression ratio. Make sure you always compile with flag `-e` as seen in the demo files. In case you want to provide your own optimized abbreviations, just set `Consant CUSTOM_ABBREVIATIONS` and then import your file as described in the Inform Designer's Manual.
 
+### Inform 6 runtime error messages
+
+By default, the runtime error messages inheriting from Veneer are disabled as that saves 1694 bytes. That's not trivial when targeting retro systems. You could enable the feature by setting `Consant ENABLE_INFORM_RT_ERR`, but we recommend not to do so. The library has a set of built-in runtime errors which are not affected by this setting.
+
 ## Things that were cut
 
 One of the strenghts of Metro '84 is that it pretty much retains what you know and expect from Inform. But a few things were cut of course to make the library perform well on 8-bit machines: multiple object handling (take all, take three coins, etc), plurals, darkness, reduced look modes, reduced inventory list management, clock support, oops/undo processing, compound commands (open chest and take all from it), some lesser used verbs (but not many), he/she/it processing and a huge reduction of library responses (mostly by combining similar ones). Timers are limited to 4 and text input to 64 characters.
