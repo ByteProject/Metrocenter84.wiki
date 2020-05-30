@@ -12,6 +12,10 @@ There is a sample game in the demo folder that properly explains how to implemen
 
 By default, clothing is deactivated. You can enable the feature by setting `Constant ENABLE_WEAR`. If you keep it disabled, you save 500 bytes.
 
+### Number Parsing
+
+Recognition of numerals explicitly needs to be activated with `Constant ENABLE_NUMBERPARSING`, which will cost you 738 bytes.
+
 ### Inference
 
 Inform has a special feature called "inference". So let's assume you're holding the right key and you're in front of the right door. By entering `> open door`, the parser tries to assume what you want, adds his assumption to your command `>open door (with the key)` and executes your order accordingly. In most cases this works well, and it's definitely a nice feature, but in some cases inference goes either wrong or feels awkward. You can always fix weird behavior by adding your own code, but in a constrained environment, you might want to deactivate it, which you can. Just set `Constant DISABLE_INFERENCE`.
