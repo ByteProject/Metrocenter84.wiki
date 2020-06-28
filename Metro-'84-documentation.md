@@ -22,7 +22,7 @@ Setting a flag on or off means calling the routine `SetFlag(flag#)` or `ClearFla
 
 Testing a flag is accomplished by calling `FlagIsSet` or `FlagIsClear`. So if you have a piece of code that should only be run if the parrot has been fed, you would enclose it in an `if (FlagIsSet(F_FED_PARROT)) { ... }` statement. Naturally, you can test if a flag is clear by calling `FlagIsClear` instead.
 
-![metro flags testing source screenshot](https://p196.p4.n0.cdn.getcloudapp.com/items/9ZujDgKR/flags_code_example.png
+![metro flags testing source screenshot](https://p196.p4.n0.cdn.getcloudapp.com/items/9ZujDgKR/flags_code_example.png)
 
 ### Clothing
 
