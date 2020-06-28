@@ -10,7 +10,7 @@ There is a sample game in the demo folder that properly explains how to implemen
 
 ### Flags
 
-This is a simple system to provide on/off flags that only take up one bit of memory; thus, there's no need to waste memory (and global variables) by declaring a variable such as "doneflag" or some such, allocating an entire sixteen bits to a variable that will never be anything other than 0 or 1.
+Metrocenter '84 comes with a simple system to provide on/off flags that only take up one bit of memory; thus, there's no need to waste memory (and global variables) by declaring a variable such as "doneflag" or some such, allocating an entire sixteen bits to a variable that will never be anything other than 0 or 1.
 
 Here's how to use it in your adventures: After inclusing `Parser` set the constant `FLAG_COUNT` to the number of flags you need, then include `Flags`. When you start using a new flag, create a constant with a descriptive name. You may also want to add a comment, or keep a list on the side regarding the meaning of each flag.
 
