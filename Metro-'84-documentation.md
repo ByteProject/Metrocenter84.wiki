@@ -8,6 +8,22 @@ Version 3 of the Z-Machine has a total object limit of 255. That's not much cons
 
 There is a sample game in the demo folder that properly explains how to implement and use metro_scenery.
 
+### Flags
+
+This is a simple system to provide on/off flags that only take up one bit of memory; thus, there's no need to waste memory (and global variables) by declaring a variable such as "doneflag" or some such, allocating an entire sixteen bits to a variable that will never be anything other than 0 or 1.
+
+Here's how to use it in your adventures: After inclusing `Parser` set the constant `FLAG_COUNT` to the number of flags you need, then include `Flags`. When you start using a new flag, create a constant with a descriptive name. You may also want to add a comment, or keep a list on the side regarding the meaning of each flag.
+
+![metro flags declaration screenshot](https://p196.p4.n0.cdn.getcloudapp.com/items/v1ueLQLq/flags_declaration.png)
+
+You get the idea. Note that the first flag is flag #0.
+
+Setting a flag on or off means calling the routine `SetFlag(flag#)` or `ClearFlag(flag#)`. To indicate that the player has saved the cat, call `SetFlag(F_SAVED_CAT);`, and to turn off that flag, call `ClearFlag(F_SAVED_CAT);`.
+
+Testing a flag is accomplished by calling `FlagIsSet` or `FlagIsClear`. So if you have a piece of code that should only be run if the parrot has been fed, you would enclose it in an `if (FlagIsSet(F_FED_PARROT)) { ... }` statement. Naturally, you can test if a flag is clear by calling `FlagIsClear` instead.
+
+![metro flags testing source screenshot](https://p196.p4.n0.cdn.getcloudapp.com/items/9ZujDgKR/flags_code_example.png
+
 ### Clothing
 
 By default, clothing is deactivated. You can enable the feature by setting `Constant ENABLE_WEAR`. If you keep it disabled, you save 500 bytes.
